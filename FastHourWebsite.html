@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="okok.css">
+    <title>Document</title>
+   
+</head>
+<body style="color: brown;">
+    <div class="contact-container">
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+            <div class="contact-left-title">
+                <h2>BUILD YOUR WEBSITE</h2>
+                <hr>
+            </div>
+            <input type="hidden" name="access_key" value="2cf0e21c-4d20-42cb-a2da-b1f2519a6e3f">
+            <input type="text" name="name" placeholder="Your Full Name" class="contact-inputs" required>
+            <input type="email" name="email" placeholder="Your Email Address" class="contact-inputs" required>
+            <textarea rows="10" cols="40" name="message" placeholder="Your Message" class="contact-inputs" required ></textarea>
+            <button type="submit">Submit</button>
+
+
+
+        
+        </form>
+        <div class="contact-right">
+
+        </div>
+    </div>
+
+    <h1
+        style="
+            color: dodgerblue;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 60px;"
+    >
+        Welcome I Can Help You, Build You a Website  
+    </h1>
+    <p>
+    </p>
+    <textarea rows="10" cols="40" placeholder="Tell me how I can help you today.(Make You A Website)"></textarea>
+    <textarea rows="10" cols="40" placeholder="Description and More Information."></textarea>
+    <label for="mySlider">Select Value:</label>
+    <input type="range" id="mySlider" name="volume" min="0" max="100" value="50">
+
+
+
+<div class="slider-box">
+    <label for="priceRange">Price Range</label>
+    <br>
+    <input type="text" id="priceRange" readonly>
+    <div id="price-range" class="slider"></div>
+</div>
+
+<div class="slider-container">
+    <!-- Define range from 1 to 100 -->
+    <input type="range" id="myRange" min="1" max="100" value="50">
+    <!-- Element where the number will appear -->
+     <p>Value: <span id="valueDisplay">50</span></p>
+</div>
+
+<script>
+    const slider = document.getElementById("myRange");
+    const output = document.getElementById("valueDisplay");
+
+    // Update the display whenever the slider moves
+    slider.oninput = function() {
+        output.innerHTML = this.value;
+    }
+</script>
+
+
+
+
+
+    <br>
+    <button 
+        style="
+            background-color: #593817;
+            color: aliceblue;
+            border: none;
+            padding: 20px;
+            margin: 20px; "
+    
+    >   Submit Order
+    </button>
+
+</body>
+</html>
+
+
